@@ -1,4 +1,4 @@
-# Fast Local Media Harvester / 高速本地媒体搜寻与复制工具
+# Fast Local Media Harvester
 
 ## Overview / 项目简介
 
